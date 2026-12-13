@@ -1,0 +1,8 @@
+{
+  "name": "Mindstorm-Tech Hub \u0026 FlowSLA",
+  "description": "Unified PIN-gated portal hub, role-adaptive FlowSLA project and SLA workspace, dual-view brain-dump notes, immutable audit trail, and Portal Admin console for Mindstorm-Tech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
